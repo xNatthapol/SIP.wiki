@@ -8,7 +8,10 @@ The application will be implemented in 5 iterations. At the start of each iterat
 
 ## Milestones
 
-**To be added**.
+| Iteration | Milestone |
+| :-------: | :-------- |
+|     1     | Set up a GitHub repository for version control and project collaboration. |
+|           | Define the project goal and visualization. |
 
 ## Technology and Tools
 - Python programming language to implement the application.

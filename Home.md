@@ -6,6 +6,7 @@
 * [[Domain Model]]
 * [Project Note](https://docs.google.com/document/d/1v_2_aDiPaJWCiSKYW3Xas4cKKB8wDLXjPKM1-oqmZeg/edit)
 * [[Retrospective]]
+* [[Coding Standard]]
 
 
 ## Iteration Plans

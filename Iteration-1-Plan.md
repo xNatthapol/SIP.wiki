@@ -4,7 +4,7 @@ The goal of this iteration is to create a repo, wiki, project and define the pro
 
 ## Features
 
-To be added.
+1. The vision statement on the Github wiki has a list of main features.
 
 ## Milestone
 

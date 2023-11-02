@@ -4,7 +4,9 @@ The application will be implemented in 5 iterations. At the start of each iterat
 
 ## Timeline
 
-**To be added**.
+| Iteration | Features |
+| :-------: | :------- |
+|     1     | The vision statement on the Github wiki has a list of main features. |
 
 ## Milestones
 

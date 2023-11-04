@@ -1,6 +1,6 @@
 ## UML class diagram
 
-<img width="813" alt="image" src="https://github.com/xNatthapol/SIP/assets/115071646/cd7c99e3-1a8f-4afc-bacd-34ba2b034ed8">
+<img width="781" alt="image" src="https://github.com/xNatthapol/SIP/assets/115071646/a03613b4-d721-45a3-a88f-7b9d02680c79">
 
 ## Explanation
 

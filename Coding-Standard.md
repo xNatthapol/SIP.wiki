@@ -40,9 +40,9 @@
 
 4. Naming Conventions:
     - Avoid `l`, `O`, `I` as a single character variable
-    - Class naming with capital word `ClassName`
+    - Class naming with capital letters `ClassName`
     - function naming with lowercase `function(a, b)`
-    - Constant variable naming with all capital letter `THIS_IS_CONSTANTS`
+    - Constant variable naming with all uppercase `THIS_IS_CONSTANTS`
 5. Style Checker:
     - `flake8`
     - `pylon`

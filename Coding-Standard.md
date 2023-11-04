@@ -40,7 +40,7 @@
 
 4. Naming Conventions:
     - Avoid `l`, `O`, `I` as a single character variable
-    - Class naming with capital letters `ClassName`
+    - Class naming with CapWord `ClassName`
     - function naming with lowercase `function(a, b)`
     - Constant variable naming with all uppercase `THIS_IS_CONSTANTS`
 5. Style Checker:

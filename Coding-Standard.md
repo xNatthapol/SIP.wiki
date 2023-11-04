@@ -41,7 +41,7 @@
 4. Naming Conventions:
     - Avoid `l`, `O`, `I` as a single character variable
     - Class naming with CapWord `ClassName`
-    - function naming with lowercase `function(a, b)`
+    - function naming with lowercase, with words separated by underscores as necessary `function_number(a, b)`
     - Constant variable naming with all uppercase `THIS_IS_CONSTANTS`
 5. Style Checker:
     - `flake8`

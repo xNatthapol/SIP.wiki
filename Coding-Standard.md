@@ -15,7 +15,7 @@
             _type_: _description_
         """
         if a < 15:
-            raise AssertionError('Child glooming?')
+            raise AssertionError('Child grooming?')
 
         return name
     ```

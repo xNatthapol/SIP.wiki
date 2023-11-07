@@ -7,6 +7,10 @@ The application will be implemented in 5 iterations. At the start of each iterat
 | Iteration | Features |
 | :-------: | :------- |
 |     1     | The vision statement on the Github wiki has a list of main features. |
+|     2     | User authentication for secure access to the application. |
+|           | Cocktail search functionality by integrating with TheCocktailDB API. |
+|           | Unit tests to ensure the reliability and correctness of the application. |
+
 
 ## Milestones
 
@@ -14,6 +18,9 @@ The application will be implemented in 5 iterations. At the start of each iterat
 | :-------: | :-------- |
 |     1     | Set up a GitHub repository for version control and project collaboration. |
 |           | Define the project goal and visualization. |
+|     2     | The login functionality is available to the user. |
+|           | Cocktails can be searched for by name and ingredients. |
+|           | Added unit tests for authentication, models, and searching functions. |
 
 ## Technology and Tools
 - Python programming language to implement the application.

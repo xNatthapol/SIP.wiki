@@ -45,4 +45,4 @@
     - Constant variable naming with all uppercase `THIS_IS_CONSTANTS`
 5. Style Checker:
     - `flake8`
-    - `pylon`
+    - `pylint`

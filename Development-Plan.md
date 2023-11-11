@@ -10,7 +10,8 @@ The application will be implemented in 5 iterations. At the start of each iterat
 |     2     | User authentication for secure access to the application. |
 |           | Cocktail search functionality by integrating with TheCocktailDB API. |
 |           | Unit tests to ensure the reliability and correctness of the application. |
-
+|     3     | The user can view the cocktail's details. |
+|           | Application more attractive and interesting. |
 
 ## Milestones
 
@@ -21,8 +22,12 @@ The application will be implemented in 5 iterations. At the start of each iterat
 |     2     | The login functionality is available to the user. |
 |           | Cocktails can be searched for by name and ingredients. |
 |           | Added unit tests for authentication, models, and searching functions. |
+|     3     | The user can fully interact with the application. |
+|           | The detail has been appeared for user request. |
+|           | Making application more attractive and interesting. |
 
 ## Technology and Tools
+
 - Python programming language to implement the application.
 - Django web framework.
 - Github for source code repository, issue tracking, and automatic testing.

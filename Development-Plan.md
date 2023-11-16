@@ -16,6 +16,7 @@ The application will be implemented in 5 iterations. At the start of each iterat
 |           | Authenticated users can post their own recipes to the community. |
 |           | Authenticated users can put their favorite cocktail recipes into the bookmark. |
 |           | Cocktail mini-game where users can guess the ingredients of a cocktail. |
+|     5     | Wrap up small details. |
 
 ## Milestones
 
@@ -32,6 +33,7 @@ The application will be implemented in 5 iterations. At the start of each iterat
 |     4     | Providing a community page where users can post their own recipes to the community page. |
 |           | Added unit tests for display details and user functions on the community page. |
 |           | A cocktail mini-game is available for users to play. |
+|     5     | Complete the final touches and close out minor tasks. |
 
 ## Technology and Tools
 

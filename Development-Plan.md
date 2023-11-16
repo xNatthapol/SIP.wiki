@@ -12,6 +12,10 @@ The application will be implemented in 5 iterations. At the start of each iterat
 |           | Unit tests to ensure the reliability and correctness of the application. |
 |     3     | The user can view the cocktail's details. |
 |           | Application more attractive and interesting. |
+|     4     | Create unofficial recipes page. |
+|           | Authenticated users can post their own recipes to the community. |
+|           | Authenticated users can put their favorite cocktail recipes into the bookmark. |
+|           | Cocktail mini-game where users can guess the ingredients of a cocktail. |
 
 ## Milestones
 
@@ -25,6 +29,9 @@ The application will be implemented in 5 iterations. At the start of each iterat
 |     3     | The user can fully interact with the application. |
 |           | The detail has been appeared for user request. |
 |           | Making application more attractive and interesting. |
+|     4     | Providing a community page where users can post their own recipes to the community page. |
+|           | Added unit tests for display details and user functions on the community page. |
+|           | A cocktail mini-game is available for users to play. |
 
 ## Technology and Tools
 

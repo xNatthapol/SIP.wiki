@@ -9,3 +9,6 @@
 ## SearchView - Cocktail and Ingredient Search
 
 ![Untitled-2](https://github.com/xNatthapol/SIP/assets/113856985/d431cbe4-d3c2-4463-b8e0-ea39459c9ef0)
+
+## Add Cocktail to Favourite
+![
